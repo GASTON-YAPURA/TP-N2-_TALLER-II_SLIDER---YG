@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP N2 - TALLER DE DISEÑO DE SOFT. II</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Contenedor Total del Slider -->
+    <div class="slider-container">
+
+        <!-- Contenedor de Imágenes -->
+        <div class="slider">
+            <div class="slide"><img src="img/img1.png"></div>
+            <div class="slide"><img src="img/img2.png"></div>
+            <div class="slide"><img src="img/img3.jpg"></div>
+            <div class="slide"><img src="img/img4.jpg"></div>
+        </div>
+
+        <!-- Botones de Navegación (Flechas Angulares) -->
+        <div class="button">
+            <!-- Entidades HTML (&#10094; y &#10095; ) -->
+            <button onclick="anteriorSlide()">&#10094;</button>
+            <button onclick="siguienteSlide()">&#10095;</button>
+        </div>
+
+        <!-- Contenedor de dots (Puntos) -->
+        <div class="dots-container"> 
+            <!-- Creamos los puntos para la navegacion de las imágenes pero con html -->
+            <!-- <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div> -->
+        </div>
+
+    </div>
+
+    
+    <script src="main.js"></script>
+</body>
+</html>
